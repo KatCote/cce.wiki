@@ -1,6 +1,4 @@
----
-### Welcome to the CCE wiki!
----
+## Welcome to the CCE wiki!
 
 # About
 >[!NOTE]
