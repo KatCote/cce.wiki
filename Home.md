@@ -9,5 +9,4 @@ WBS
 
 # Special Thanks
 
-Sean Barrett (aka "nothings") for STB headers </br>
-Link: <https://github.com/nothings/stb>
+[Sean Barrett](https://github.com/nothings/stb) (aka "nothings") for STB headers
