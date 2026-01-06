@@ -6,3 +6,8 @@ Welcome to the CCE wiki!
 
 # History
 WBS
+
+# Special Thanks
+
+Sean Barrett (aka "nothings") for STB headers </br>
+Link: <https://github.com/nothings/stb>
