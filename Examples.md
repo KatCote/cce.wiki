@@ -12,6 +12,6 @@ test-chunk
 
 test-moving-grid
 
-<img width="384" height="220" alt="image" src="https://github.com/user-attachments/assets/caaf5b19-465b-46fa-b0c6-315890a1b58b" />
+<img width="384" height="220" alt="image" src="https://github.com/user-attachments/assets/14872358-d23b-4e4a-b3e3-477bff309318" />
 
 test-sprite
