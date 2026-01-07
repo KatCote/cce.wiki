@@ -1,5 +1,4 @@
 # Gallery
-### What results are expected when running the tests:
 
 <img width="384" height="220" alt="image" src="https://github.com/user-attachments/assets/99ac8cac-80a1-4155-9e39-6ed7139a37fa" />
 
